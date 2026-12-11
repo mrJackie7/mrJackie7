@@ -1,23 +1,31 @@
-## Hey there. 
-### Name is Joshua Christianto. Here is my profile.
-### My coding stats:
+# Hi, I'm Joshua Christianto 👋
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=mrJackie7&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+Full-Stack Software Developer based in Indonesia, with over five years of professional experience in enterprise application development.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=mrJackie7&count_private=true)](https://github.com/anuraghazra/github-readme-stats)
+## What I Do
 
+- Full-stack web application development
+- PHP and Laravel development
+- Legacy PHP application modernization
+- REST API and database integration
+- Application debugging and security remediation
+- Docker-based application deployment
 
-<!--
-**mrJackie7/mrJackie7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Technology Stack
 
-Here are some ideas to get you started:
+**Backend:** PHP, Laravel, CodeIgniter
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Frontend:** React, TypeScript, JavaScript, Bootstrap, Tailwind CSS
+
+**Database:** MySQL, Microsoft SQL Server, SQLite
+
+**Infrastructure:** Apache, Docker, Azure App Service
+
+## Professional Availability
+
+Available for remote freelance projects, particularly application maintenance, bug fixing, backend development, and legacy system modernization.
+
+## Contact
+
+- Email: joshua.christianto0@gmail.com
+- [LinkedIn](https://www.linkedin.com/in/joshua-christianto-25a232163)
